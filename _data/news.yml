@@ -6,6 +6,10 @@
 
 - date: "Nov 2026"
   type: "Publication"
+  text: "New preprint: <em>Decision-Focused Learning for Multistage Stochastic Programs, with Application to Power Network Repair Scheduling</em>. We develop a decision-focused learning framework for multistage stochastic programs with discrete decisions, in which a neural network trained on offline single-scenario problems avoids building scenario trees. Applied to power network repair scheduling under stochastic failures with a per-stage budget, it is the cheapest policy evaluated on both the 5-bus and IEEE 14-bus networks (14–23% below the next-best) and decides orders of magnitude faster than model-predictive control. <a href='https://arxiv.org/abs/2611.34419' target='_blank'>arXiv:2611.34419</a> · <a href='https://github.com/DavidKrame/DFL_for_MSP__Application_to_power_network_repair' target='_blank'>Code</a>"
+
+- date: "Nov 2026"
+  type: "Publication"
   text: "New preprint: <em>A Rollout-Based Approach to Real-Time Topology and Dispatch Control in the AI4RealNet L2RPN Benchmark</em>. As a side project, we took part in the L2RPN AI4RealNet 2026 Challenge organised by RTE and built a controller for its 118-bus grid that combines convex optimization with short look-ahead simulations, with no learning involved. It completed 189 of 208 test scenarios and had the second-best score-to-computation-time ratio among the five top-ranked entries. <a href='https://arxiv.org/abs/2611.20985' target='_blank'>arXiv:2611.20985</a> · <a href='https://github.com/DavidKrame/RAD_agent__AI4RealNet_competition' target='_blank'>Code</a>"
 
 - date: "Aug 2026"
