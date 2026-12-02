@@ -4,6 +4,10 @@
 #     type: "Position"   # Options: Position, Publication, Education, Talk, Other
 #     text: "Your news text here. You can use <a href='...'>links</a>."
 
+- date: "Dec 2026"
+  type: "Talk"
+  text: "Gave a guest lecture, <em>New Approaches in Optimization under Uncertainty: Contextual Optimization and Decision-Focused Learning</em>, to close the Mathematical Optimization course at Vrije Universiteit Amsterdam. It covered why decisions need context, how to train prediction models through a solver, and how this extends to multistage problems, with examples from our recent work. <a href='/assets/slides_guest_lecture_mathoptim.pdf'>Access the slides here</a>."
+
 - date: "Nov 2026"
   type: "Publication"
   text: "New preprint: <em>Decision-Focused Learning for Multistage Stochastic Programs, with Application to Power Network Repair Scheduling</em>. We develop a decision-focused learning framework for multistage stochastic programs with discrete decisions, in which a neural network trained on offline single-scenario problems avoids building scenario trees. Applied to power network repair scheduling under stochastic failures with a per-stage budget, it is the cheapest policy evaluated on both the 5-bus and IEEE 14-bus networks (14–23% below the next-best) and decides orders of magnitude faster than model-predictive control. <a href='https://arxiv.org/abs/2611.34419' target='_blank'>arXiv:2611.34419</a> · <a href='https://github.com/DavidKrame/DFL_for_MSP__Application_to_power_network_repair' target='_blank'>Code</a>"
